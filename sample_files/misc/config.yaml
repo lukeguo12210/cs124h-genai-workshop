@@ -1,0 +1,43 @@
+# Workshop Configuration
+
+workshop:
+  name: CS124H GenAI Workshop
+  version: 1.0.0
+  date: 2025-10-30
+
+modules:
+  module1:
+    enabled: true
+    notebook: module1_intro.ipynb
+    estimated_time: 60
+
+  module2:
+    enabled: true
+    notebook: module2_utility_agent.ipynb
+    estimated_time: 120
+    agent_type: utility
+
+  module3:
+    enabled: true
+    notebook: module3_multi_agent.ipynb
+    estimated_time: 150
+    agent_type: orchestrator
+    sub_agents:
+      - file_manager
+      - file_comprehender
+      - duplicate_detector
+
+openai:
+  default_model: gpt-3.5-turbo
+  temperature: 0.7
+  max_tokens: 1000
+
+paths:
+  sample_files: ./sample_files
+  agent_states: ./agent_states
+  notebooks: .
+
+ui:
+  framework: streamlit
+  port: 8501
+  theme: light

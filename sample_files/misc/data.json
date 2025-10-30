@@ -1,0 +1,48 @@
+{
+  "workshop": {
+    "name": "CS124H GenAI Workshop",
+    "topic": "Building AI Agents",
+    "modules": [
+      {
+        "id": 1,
+        "title": "Introduction to AI Agents",
+        "duration_minutes": 60,
+        "objectives": [
+          "Understand what AI agents are",
+          "Learn agent components",
+          "Set up development environment"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Build a Utility Agent",
+        "duration_minutes": 120,
+        "objectives": [
+          "Implement tools for agents",
+          "Build single-purpose agent",
+          "Handle conversations",
+          "Export agent configuration"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Multi-Agent Orchestration",
+        "duration_minutes": 150,
+        "objectives": [
+          "Understand multi-agent architecture",
+          "Implement specialized agents",
+          "Build orchestrator",
+          "Handle inter-agent communication"
+        ]
+      }
+    ],
+    "students": 45,
+    "instructor": "Luke Guo",
+    "tech_stack": {
+      "language": "Python",
+      "llm_api": "OpenAI",
+      "ui_framework": "Streamlit",
+      "notebooks": "Jupyter"
+    }
+  }
+}
